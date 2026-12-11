@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d1b">
+<title>DSP AI Tools | Discover AI Tools</title>
+<meta name="description" content="Discover the best AI tools for writing, images, video, music, coding and productivity.">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ background:#090d1b;color:#f5f6ff;
+ font-family:Arial,sans-serif;line-height:1.6
+}
+.container{width:92%;max-width:1100px;margin:auto}
+header{
+ padding:18px 0;border-bottom:1px solid #29334c;
+ display:flex;justify-content:space-between;align-items:center
+}
+.logo{font-size:21px;font-weight:bold;color:#a99aff}
+nav a{color:#c2c9dc;text-decoration:none;margin-left:15px;font-size:13px}
+.hero{text-align:center;padding:65px 10px 45px}
+.tag{
+ display:inline-block;background:#211e48;color:#c5baff;
+ border:1px solid #5548a0;padding:6px 15px;
+ border-radius:30px;font-size:12px
+}
+h1{font-size:clamp(35px,7vw,60px);line-height:1.15;margin:20px 0}
+h1 span{color:#9685ff}
+.hero p{color:#aab5cc;max-width:620px;margin:auto;font-size:14px}
+.search{
+ display:flex;max-width:650px;margin:28px auto 18px;
+ background:white;border-radius:12px;padding:6px
+}
+.search input{
+ flex:1;min-width:0;border:0;outline:0;padding:13px;color:#111;font-size:14px
+}
+button{
+ cursor:pointer;border:0;background:#7966f4;
+ color:white;padding:12px 18px;border-radius:9px;font-weight:bold
+}
+.categories{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:22px}
+.category{
+ background:#151e32;color:#bdc6da;border:1px solid #34405c;
+ border-radius:30px;padding:9px 15px
+}
+.category.active,.category:hover{background:#6856d9;color:white}
+.section{padding:35px 0}
+.heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.heading h2{font-size:25px}
+.heading small{color:#9eabc4}
+.featured{
+ background:linear-gradient(120deg,#252052,#17263e);
+ border:1px solid #6556b8;border-radius:17px;padding:25px;margin-bottom:25px
+}
+.featured p{color:#bbc5da;margin:10px 0 18px;font-size:14px}
+.featured a,.visit{
+ display:inline-block;background:#7966f4;color:white;
+ text-decoration:none;padding:10px 16px;border-radius:8px;font-size:13px
+}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.card{
+ background:#141e32;border:1px solid #2b3a58;
+ border-radius:15px;padding:19px;display:flex;flex-direction:column
+}
+.cardtop{display:flex;align-items:center;gap:12px}
+.icon{
+ width:43px;height:43px;background:#273456;border-radius:12px;
+ display:grid;place-items:center;color:#c8bcff;font-weight:bold
+}
+.card h3{font-size:16px}
+.card .type{color:#a99aff;font-size:11px}
+.card p{font-size:13px;color:#abb8d0;margin:17px 0;flex:1}
+.cardbottom{display:flex;justify-content:space-between;align-items:center;gap:5px}
+.cardbottom small{color:#8795b0;font-size:10px}
+.visit{padding:9px 11px;font-size:11px}
+.empty{display:none;text-align:center;color:#aab5cc;padding:25px}
+.about{
+ background:#141e32;border:1px solid #2b3a58;
+ border-radius:15px;padding:25px;margin:25px 0
+}
+.about p{color:#aab5cc;font-size:13px;margin-top:10px}
+footer{
+ border-top:1px solid #29334c;padding:25px 0;
+ text-align:center;color:#8997b0;font-size:12px
+}
+@media(max-width:750px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:500px){
+ .grid{grid-template-columns:1fr}
+ nav a{margin-left:8px;font-size:11px}
+ .hero{padding-top:45px}
+ .heading h2{font-size:21px}
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+ <div class="logo">✦ DSP AI TOOLS</div>
+ <nav>
+  <a href="#tools">Explore</a>
+  <a href="#about">About</a>
+ </nav>
+</header>
+
+<section class="hero">
+ <div class="tag">✦ YOUR AI DISCOVERY PLATFORM</div>
+ <h1>Discover AI Tools.<br><span>Build Your Future.</span></h1>
+ <p>Explore useful Artificial Intelligence tools for creativity, learning, content creation and productivity.</p>
+
+ <div class="search">
+  <input id="search" type="search" placeholder="Search AI tools...">
+  <button onclick="render()">Search</button>
+ </div>
+
+ <div class="categories">
+  <button class="category active" data-cat="All">All tools</button>
+  <button class="category" data-cat="Writing">Writing</button>
+  <button class="category" data-cat="Image">Image</button>
+  <button class="category" data-cat="Video">Video</button>
+  <button class="category" data-cat="Music">Music</button>
+  <button class="category" data-cat="Coding">Coding</button>
+  <button class="category" data-cat="Productivity">Productivity</button>
+ </div>
+</section>
+
+<section class="section">
+ <div class="featured">
+  <div class="tag">FEATURED AI TOOL</div>
+  <h2 style="margin-top:12px">ChatGPT</h2>
+  <p>AI assistant for writing, learning, brainstorming, research and everyday tasks.</p>
+  <a href="https://chatgpt.com/" target="_blank" rel="noopener">Visit ChatGPT ↗</a>
+ </div>
+</section>
+
+<section class="section" id="tools">
+ <div class="heading">
+  <h2>Explore AI Tools</h2>
+  <small id="count">24 tools</small>
+ </div>
+ <div class="grid" id="grid"></div>
+ <div class="empty" id="empty">No tools found. Try another search.</div>
+</section>
+
+<section class="about" id="about">
+ <h2>About DSP AI Tools</h2>
+ <p>DSP AI Tools is an independent directory to help people discover AI tools in one place. Tool features and pricing may change. Always check the official website before using any service.</p>
+</section>
+
+<footer>
+ <p>© <span id="year"></span> DSP AI Tools. All rights reserved.</p>
+ <p>Discover • Explore • Create</p>
+</footer>
+
+</div>
+
+<script>
+const tools=[
+["ChatGPT","Writing","G","AI assistant for writing, learning and research.","https://chatgpt.com/"],
+["Google Gemini","Writing","Ge","Google AI assistant for questions and creative tasks.","https://gemini.google.com/"],
+["Claude","Writing","Cl","AI assistant for writing and analysis.","https://claude.ai/"],
+["Microsoft Copilot","Writing","Co","AI assistant for everyday productivity.","https://copilot.microsoft.com/"],
+["Grammarly","Writing","Gr","Improve writing, grammar and clarity.","https://www.grammarly.com/"],
+["QuillBot","Writing","Q","Paraphrasing and editing text.","https://quillbot.com/"],
+["Canva","Image","Ca","Create graphics and social media designs.","https://www.canva.com/"],
+["Adobe Firefly","Image","Af","AI image generation and editing.","https://firefly.adobe.com/"],
+["Leonardo AI","Image","L","Generate creative images with AI.","https://leonardo.ai/"],
+["Ideogram","Image","I","Create images from text prompts.","https://ideogram.ai/"],
+["Microsoft Designer","Image","Md","Create visual designs and graphics.","https://designer.microsoft.com/"],
+["remove.bg","Image","Rb","Remove image backgrounds.","https://www.remove.bg/"],
+["Runway","Video","Rw","AI video generation tools.","https://runwayml.com/"],
+["Pika","Video","Pk","Create AI-generated videos.","https://pika.art/"],
+["Luma AI","Video","Lu","AI video and visual storytelling.","https://lumalabs.ai/"],
+["CapCut","Video","Cc","Video editing and captions.","https://www.capcut.com/"],
+["InVideo AI","Video","Iv","Create videos from prompts.","https://invideo.io/"],
+["VEED","Video","Vd","Online video editing tools.","https://www.veed.io/"],
+["Suno","Music","Su","Generate songs using AI.","https://suno.com/"],
+["Udio","Music","Ud","AI music creation.","https://www.udio.com/"],
+["GitHub Copilot","Coding","Gh","AI coding assistant.","https://github.com/features/copilot"],
+["Replit","Coding","Rp","Build software online.","https://replit.com/"],
+["Cursor","Coding","Cu","AI-powered code editor.","https://cursor.com/"],
+["Notion AI","Productivity","Na","AI tools for notes and productivity.","https://www.notion.com/product/ai"]
+];
+
+let active="All";
+
+function render(){
+ const q=document.getElementById("search").value.toLowerCase().trim();
+ const result=tools.filter(t=>
+  (active==="All"||t[1]===active)&&
+  t.join(" ").toLowerCase().includes(q)
+ );
+
+ document.getElementById("grid").innerHTML=result.map(t=>`
+ <article class="card">
+  <div class="cardtop">
+   <div class="icon">${t[2]}</div>
+   <div><h3>${t[0]}</h3><span class="type">${t[1]}</span></div>
+  </div>
+  <p>${t[3]}</p>
+  <div class="cardbottom">
+   <small>Official Website</small>
+   <a class="visit" href="${t[4]}" target="_blank" rel="noopener">Visit ↗</a>
+  </div>
+ </article>
+ `).join("");
+
+ document.getElementById("count").textContent=result.length+" tools";
+ document.getElementById("empty").style.display=result.length?"none":"block";
+}
+
+document.querySelectorAll(".category").forEach(btn=>{
+ btn.addEventListener("click",()=>{
+  document.querySelectorAll(".category").forEach(b=>b.classList.remove("active"));
+  btn.classList.add("active");
+  active=btn.dataset.cat;
+  render();
+ });
+});
+
+document.getElementById("search").addEventListener("input",render);
+document.getElementById("year").textContent=new Date().getFullYear();
+render();
+</script>
+</body>
+</html>
